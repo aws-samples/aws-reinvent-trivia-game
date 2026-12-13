@@ -9,10 +9,10 @@ queue_rules:
       - -merged
       - -closed
     merge_conditions:
-      - status-success=Game App
-      - status-success=Game Infra
-      - status-success=Pipelines
-      - status-success=Static Site
+      - check-success=Game App
+      - check-success=Game Infra
+      - check-success=Pipelines
+      - check-success=Static Site
     merge_method: squash
 
 pull_request_rules:
